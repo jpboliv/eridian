@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.7.1](https://github.com/jpboliv/eridian/compare/eridian-plugin-v0.7.0...eridian-plugin-v0.7.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* keep the buddy frame out of state.json ([8fc8ce0](https://github.com/jpboliv/eridian/commit/8fc8ce0f786c68ec0f432c158deeadfa1af75199))
+* keep the buddy frame out of state.json ([ee79ac2](https://github.com/jpboliv/eridian/commit/ee79ac25042e2f7b621db660e8f97bb9d662624a))
+* reclaim a state lock left by a dead holder ([97e02e8](https://github.com/jpboliv/eridian/commit/97e02e800fa522bc8fba945e4b04b280d3343e7f))
+* reclaim a state lock left by a dead holder ([4e2b7db](https://github.com/jpboliv/eridian/commit/4e2b7db0620f2ffb18524e652ec02bbee970ad16))
+* serialise stale-lock reclaim and release only an owned lock ([2e3f541](https://github.com/jpboliv/eridian/commit/2e3f541b6bbb881b4c21b2cc43b548fdfe624b11))
+
 ## [0.7.0](https://github.com/jpboliv/eridian/compare/eridian-plugin-v0.6.1...eridian-plugin-v0.7.0) (2026-10-21)
 
 
